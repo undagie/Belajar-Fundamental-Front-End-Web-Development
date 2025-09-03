@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Aplikasi Catatan</title>
+    <script
+      type="module"
+      src="https://unpkg.com/@phosphor-icons/webcomponents"
+    ></script>
+  </head>
+
+  <body>
+    <div class="page-loader" id="pageLoader">
+      <loading-indicator></loading-indicator>
+    </div>
+    <div class="app-container hidden" id="appContainer">
+      <app-header></app-header>
+
+      <note-form></note-form>
+
+      <filter-bar></filter-bar>
+
+      <section id="notesSection">
+        <h2>Daftar Catatan</h2>
+        <loading-indicator id="loadingIndicator"></loading-indicator>
+        <div id="notesList" class="notes-grid"></div>
+      </section>
+
+      <footer class="footer">
+        <p>
+          &copy; 2025 <strong>Muhammad Edya Rosadi</strong> - Hak cipta
+          dilindungi. | Submission for Dicoding
+        </p>
+      </footer>
+    </div>
+  </body>
+</html>
